@@ -84,18 +84,6 @@ Hi, I'm **Afnan Afsal** — a Computer Science Engineering graduate (B.Tech, 202
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=afnanafsal&show_icons=true&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=afnanafsal&theme=tokyonight&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=afnanafsal&layout=compact&theme=tokyonight&hide_border=false)
-
-</div>
-
----
-
 ## Connect With Me
 
 <div align="center">
@@ -116,3 +104,4 @@ Hi, I'm **Afnan Afsal** — a Computer Science Engineering graduate (B.Tech, 202
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0ea5e9&height=120&section=footer" width="100%"/>
 </div>
+
